@@ -1,0 +1,168 @@
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 12px;
+  width: 300px;
+
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Ubuntu, sans-serif;
+
+  background: #f9fafb;
+  color: #111827;
+}
+
+/* ---------- Headings ---------- */
+h3 {
+  margin: 0 0 10px;
+  font-size: 16px;
+  font-weight: 600;
+  text-align: center;
+}
+
+h4 {
+  margin: 14px 0 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+}
+
+/* ---------- Inputs ---------- */
+input,
+select {
+  width: 100%;
+  height: 34px;
+  padding: 6px 8px;
+
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+
+  font-size: 13px;
+  color: #111827;
+
+  transition: border 0.15s, box-shadow 0.15s;
+}
+
+input::placeholder {
+  color: #9ca3af;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+/* ---------- Checkbox Row ---------- */
+label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #374151;
+  margin: 6px 0;
+}
+
+input[type="checkbox"] {
+  width: auto;
+  height: auto;
+}
+
+/* ---------- Buttons ---------- */
+button {
+  height: 36px;
+  border-radius: 8px;
+  border: none;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: background 0.15s, transform 0.05s;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Primary action */
+#add {
+  background: #2563eb;
+  color: white;
+}
+
+#add:hover {
+  background: #1d4ed8;
+}
+
+/* Preset buttons */
+button[data-preset] {
+  background: #e5e7eb;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+button[data-preset]:hover {
+  background: #d1d5db;
+}
+
+/* ---------- List ---------- */
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0;
+}
+
+/* Rule card */
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+
+  padding: 8px 10px;
+  margin-bottom: 6px;
+
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+
+  font-size: 12px;
+  color: #111827;
+}
+
+/* Cancel button */
+li button {
+  width: 26px;
+  height: 26px;
+
+  border-radius: 50%;
+  border: none;
+
+  background: #fee2e2;
+  color: #991b1b;
+  font-weight: 600;
+}
+
+li button:hover {
+  background: #fecaca;
+}
+
+/* ---------- Time Inputs ---------- */
+input[type="time"] {
+  height: 32px;
+  font-size: 12px;
+}
+
+/* ---------- Utility ---------- */
+hr {
+  border: none;
+  height: 1px;
+  background: #e5e7eb;
+  margin: 10px 0;
+}

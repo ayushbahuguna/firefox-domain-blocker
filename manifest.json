@@ -1,0 +1,26 @@
+{
+  "manifest_version": 2,
+  "name": "Focusly",
+  "version": "1.0.0",
+  "description": "Block distracting websites using timers, schedules, presets, and focus modes.",
+  "permissions": [
+    "storage",
+    "webRequest",
+    "webRequestBlocking",
+    "notifications",
+    "<all_urls>"
+  ],
+  "background": {
+    "scripts": ["background.js"]
+  },
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_title": "Focusly"
+  },
+  "icons": {
+    "48": "icons/icon-48.svg",
+    "96": "icons/icon-96.svg",
+    "128": "icons/icon-128.svg"
+  },
+  "incognito": "spanning"
+}

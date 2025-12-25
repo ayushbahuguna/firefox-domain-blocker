@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <h3>Focusly</h3>
+
+    <input id="pattern" placeholder="eg. youtube.com or regex" />
+    <select id="type">
+      <option value="domain">Domain</option>
+      <option value="regex">Regex</option>
+    </select>
+
+    <input id="minutes" type="number" placeholder="Minutes" />
+
+    <label>
+      Schedule
+      <input type="checkbox" id="scheduleEnabled" />
+    </label>
+
+    <input type="time" id="start" value="09:00" />
+    <input type="time" id="end" value="18:00" />
+
+    <button id="add">Add Block</button>
+
+    <h4>Presets</h4>
+    <button data-preset="work">Work</button>
+    <button data-preset="study">Study</button>
+
+    <h4>Active Rules</h4>
+    <ul id="rules"></ul>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

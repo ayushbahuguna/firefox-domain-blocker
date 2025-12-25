@@ -1,0 +1,21 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect x="0" y="0" width="128" height="128" rx="28" fill="url(#bg)" />
+
+  <!-- Clock circle -->
+  <circle cx="64" cy="64" r="30" fill="none" stroke="white" stroke-width="6"/>
+
+  <!-- Clock hands -->
+  <line x1="64" y1="64" x2="64" y2="48" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <line x1="64" y1="64" x2="76" y2="64" stroke="white" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Block slash -->
+  <line x1="40" y1="88" x2="88" y2="40" stroke="#ef4444" stroke-width="8" stroke-linecap="round"/>
+</svg>
